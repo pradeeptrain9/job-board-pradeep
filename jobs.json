@@ -4239,21 +4239,30 @@
   }
  },
  {
-  "title": "AI Engineer - FDE",
-  "company": "Auxoai",
+  "title": "AI Engineer (FDE)",
+  "company": "AuxoAI",
   "location": "Bengaluru",
-  "url": "https://www.naukri.com/job-listings-ai-engineer-fde-auxoai-bengaluru-1-to-6-years-091226502766",
+  "url": "https://www.naukri.com/job-listings-ai-engineer-fde-auxoai-bengaluru-1-to-3-years-181226501515",
   "source": "Naukri",
-  "posted": "2026-12-10",
+  "posted": "2026-12-19",
   "score": 85,
-  "matched": "Forward-deployed AI agent engineering, production agent systems with reasoning/planning, LangChain/LangGraph, Python. Matches FDE target title and agentic project work (Ariadne).",
-  "gaps": "AI services/product startup, 1-6 yrs band. Pay not shown, estimate only ~20-35 LPA. Naukri profile-resume apply.",
-  "summary": "",
+  "matched": [
+   "Forward Deployed Engineer role building production AI agents",
+   "LLM reasoning + planning + decision-making over RAG-style apps",
+   "classical ML + LLM architectures in production",
+   "enterprise system integration, latency/cost constraints"
+  ],
+  "gaps": [
+   "1-3 yrs band (Pradeep ~3)",
+   "pay not shown, estimate only ~20-32 LPA product/startup band",
+   "attach-friendly: apply on company site"
+  ],
+  "summary": "AI Engineer with ~3 years building production agentic systems with LangGraph and LLM reasoning over enterprise data; fits a forward-deployed role deploying autonomous AI agents in real-world workflows.",
   "id": "auxoai-ai-engineer-fde",
-  "found": "2026-12-16",
-  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nForward-deployed-minded AI Engineer who designs and owns production agent systems (planning, reasoning, tool orchestration) with LangGraph and FastAPI for enterprise workflows.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Agent Skills \\& Agentic Workflows, LangGraph, LangChain, OpenAI/Anthropic APIs, RAG, Prompt Engineering, Pydantic, Gemini, JSON Schema\n\\item \\textbf{Languages:} Python, C++, Java, JavaScript, TypeScript, SQL, Dart\n\\item \\textbf{Frameworks:} FastAPI, Spring Boot, ReactJS, Flutter, Kubernetes\n\\item \\textbf{Tools:} Azure Databricks, Azure Functions, Helm, Postman, Git, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, JUnit, Test Case Generation\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) who designs and ships production AI agents that reason, plan and act over enterprise data, combining LLM orchestration (LangChain/LangGraph) with FastAPI services under real latency and cost constraints.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Agent Skills \\& Agentic Workflows, LangGraph, LangChain, RAG, OpenAI/Anthropic APIs, Gemini, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, TypeScript, JavaScript, SQL, Java, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, Kubernetes, ReactJS, Spring Boot, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
   "resume": {
-   "summary": "Forward-deployed-minded AI Engineer who designs and owns production agent systems (planning, reasoning, tool orchestration) with LangGraph and FastAPI for enterprise workflows.",
+   "summary": "AI Engineer (~3 yrs) who designs and ships production AI agents that reason, plan and act over enterprise data, combining LLM orchestration (LangChain/LangGraph) with FastAPI services under real latency and cost constraints.",
    "skills": [
     {
      "label": "LLM/AI",
@@ -4261,23 +4270,23 @@
       "Agent Skills & Agentic Workflows",
       "LangGraph",
       "LangChain",
-      "OpenAI/Anthropic APIs",
       "RAG",
-      "Prompt Engineering",
-      "Pydantic",
+      "OpenAI/Anthropic APIs",
       "Gemini",
-      "JSON Schema"
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
      ]
     },
     {
      "label": "Languages",
      "items": [
       "Python",
-      "C++",
-      "Java",
-      "JavaScript",
       "TypeScript",
+      "JavaScript",
       "SQL",
+      "Java",
+      "C++",
       "Dart"
      ]
     },
@@ -4285,20 +4294,20 @@
      "label": "Frameworks",
      "items": [
       "FastAPI",
-      "Spring Boot",
+      "Kubernetes",
       "ReactJS",
-      "Flutter",
-      "Kubernetes"
+      "Spring Boot",
+      "Flutter"
      ]
     },
     {
      "label": "Tools",
      "items": [
-      "Azure Databricks",
       "Azure Functions",
+      "Azure Databricks",
       "Helm",
-      "Postman",
       "Git",
+      "Postman",
       "OracleDB"
      ]
     },
@@ -4308,8 +4317,8 @@
       "CI/CD (Azure DevOps)",
       "Docker",
       "Pytest",
-      "JUnit",
-      "Test Case Generation"
+      "Test Case Generation",
+      "JUnit"
      ]
     }
    ],
@@ -16239,29 +16248,38 @@
   "title": "AI Engineer",
   "company": "Tezo",
   "location": "Hyderabad",
-  "url": "https://www.naukri.com/job-listings-ai-engineer-tezo-hyderabad-2-to-5-years-141226013584",
+  "url": "https://www.naukri.com/job-listings-ai-engineer-tezo-hyderabad-2-to-4-years-151226503529",
   "source": "Naukri",
-  "posted": "3 days ago (2026-12-15)",
-  "score": 88,
-  "matched": "AI Engineer, LLM, Python, RAG - core resume match",
-  "gaps": "Pay not shown, estimate 22-35 LPA. Possible duplicate of Tezo GenAI role.",
-  "summary": "AI Engineer with LLM, RAG and FastAPI backend experience.",
+  "posted": "2026-12-16",
+  "score": 82,
+  "matched": [
+   "production GenAI apps with LLMs",
+   "prompt engineering templates + chain-of-thought + guardrails",
+   "RAG pipelines merging enterprise data",
+   "integrate models into scalable microservices with backend/cloud teams"
+  ],
+  "gaps": [
+   "2-4 yrs band",
+   "pay not shown, estimate only ~20-30 LPA",
+   "attach-friendly: apply on company site"
+  ],
+  "summary": "Production Generative AI role: LLM apps, prompt engineering, guardrails and RAG pipelines integrated into microservices — a strong match to Pradeep's FastAPI + RAG + agentic experience.",
   "id": "tezo-ai-engineer",
-  "found": "2026-12-18",
-  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) building LLM applications with RAG, agentic workflows and FastAPI backends; deterministic Pydantic JSON contracts.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} OpenAI/Anthropic APIs, LangChain, LangGraph, RAG, Gemini, Agent Skills \\& Agentic Workflows, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, TypeScript, JavaScript, SQL, C++, Java, Dart\n\\item \\textbf{Frameworks:} FastAPI, ReactJS, Spring Boot, Flutter, Kubernetes\n\\item \\textbf{Tools:} Azure Databricks, Azure Functions, Helm, Postman, Git, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, JUnit, Test Case Generation\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) shipping production Generative AI applications: LLM-backed microservices (FastAPI), prompt engineering with guardrails, and Retrieval Augmented Generation over enterprise data.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} RAG, Prompt Engineering, LangChain, LangGraph, Agent Skills \\& Agentic Workflows, OpenAI/Anthropic APIs, Gemini, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, SQL, TypeScript, JavaScript, Java, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, Kubernetes, ReactJS, Spring Boot, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
   "resume": {
-   "summary": "AI Engineer (~3 yrs) building LLM applications with RAG, agentic workflows and FastAPI backends; deterministic Pydantic JSON contracts.",
+   "summary": "AI Engineer (~3 yrs) shipping production Generative AI applications: LLM-backed microservices (FastAPI), prompt engineering with guardrails, and Retrieval Augmented Generation over enterprise data.",
    "skills": [
     {
      "label": "LLM/AI",
      "items": [
-      "OpenAI/Anthropic APIs",
+      "RAG",
+      "Prompt Engineering",
       "LangChain",
       "LangGraph",
-      "RAG",
-      "Gemini",
       "Agent Skills & Agentic Workflows",
-      "Prompt Engineering",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
       "JSON Schema",
       "Pydantic"
      ]
@@ -16270,11 +16288,11 @@
      "label": "Languages",
      "items": [
       "Python",
+      "SQL",
       "TypeScript",
       "JavaScript",
-      "SQL",
-      "C++",
       "Java",
+      "C++",
       "Dart"
      ]
     },
@@ -16282,20 +16300,20 @@
      "label": "Frameworks",
      "items": [
       "FastAPI",
+      "Kubernetes",
       "ReactJS",
       "Spring Boot",
-      "Flutter",
-      "Kubernetes"
+      "Flutter"
      ]
     },
     {
      "label": "Tools",
      "items": [
-      "Azure Databricks",
       "Azure Functions",
+      "Azure Databricks",
       "Helm",
-      "Postman",
       "Git",
+      "Postman",
       "OracleDB"
      ]
     },
@@ -16305,8 +16323,8 @@
       "CI/CD (Azure DevOps)",
       "Docker",
       "Pytest",
-      "JUnit",
-      "Test Case Generation"
+      "Test Case Generation",
+      "JUnit"
      ]
     }
    ],
@@ -17170,5 +17188,1035 @@
     }
    ]
   }
+ },
+ {
+  "title": "GenAI Engineer",
+  "company": "Techtrinite Consulting India",
+  "location": "Remote (India)",
+  "url": "https://www.naukri.com/job-listings-genai-engineer-techtrinite-consulting-india-llp-remote-2-to-4-years-171226502500",
+  "source": "Naukri",
+  "posted": "2026-12-18",
+  "score": 84,
+  "matched": [
+   "Python + Hugging Face, LangChain, OpenAI API",
+   "agent-based systems with LangGraph / CrewAI / OpenAI agents",
+   "LLM build/fine-tune/evaluate/deploy",
+   "remote, open to India"
+  ],
+  "gaps": [
+   "pay not shown, estimate only ~18-30 LPA",
+   "attach-friendly: apply on company site"
+  ],
+  "summary": "GenAI Engineer role centred on Python, LangChain/LangGraph and agent orchestration — a direct match to Pradeep's agentic AI and RAG work; fully remote.",
+  "id": "techtrinite-consulting-india-genai-engin",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nGenAI/AI Engineer (\\~{}3 yrs) specialising in Python LLM applications and agentic orchestration with LangChain, LangGraph and OpenAI/Anthropic APIs, with hands-on RAG pipeline design and evaluation.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} LangGraph, LangChain, Agent Skills \\& Agentic Workflows, OpenAI/Anthropic APIs, Gemini, RAG, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, TypeScript, JavaScript, SQL, Java, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, ReactJS, Kubernetes, Spring Boot, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "GenAI/AI Engineer (~3 yrs) specialising in Python LLM applications and agentic orchestration with LangChain, LangGraph and OpenAI/Anthropic APIs, with hands-on RAG pipeline design and evaluation.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "LangGraph",
+      "LangChain",
+      "Agent Skills & Agentic Workflows",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "RAG",
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Java",
+      "C++",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "ReactJS",
+      "Kubernetes",
+      "Spring Boot",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Functions",
+      "Azure Databricks",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "AI Engineer (Platform Engineering)",
+  "company": "Apple",
+  "location": "Hyderabad",
+  "url": "https://www.naukri.com/job-listings-ai-engineer-platform-engineering-apple-india-pvt-ltd-hyderabad-3-to-8-years-161226502060",
+  "source": "Naukri",
+  "posted": "2026-12-17",
+  "score": 83,
+  "matched": [
+   "AiDP team: agents + retrieval grounding answers in enterprise knowledge",
+   "high-throughput event-driven services",
+   "quality measurement + failure tracing",
+   "top product company, strong hike potential"
+  ],
+  "gaps": [
+   "3-8 yrs band (Pradeep ~3, lower edge)",
+   "pay not shown, estimate only, Apple pays well above services band",
+   "attach-friendly: apply on company site"
+  ],
+  "summary": "Apple's AI platform team wants agent + retrieval systems grounded in enterprise knowledge with event-driven services — close to Pradeep's agentic RAG work, at a top product employer with large hike potential.",
+  "id": "apple-ai-engineer-platform-engineering",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) building trustworthy agent and retrieval systems that ground answers in enterprise knowledge, backed by event-driven FastAPI services, quality measurement and failure tracing.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Agent Skills \\& Agentic Workflows, RAG, LangGraph, LangChain, OpenAI/Anthropic APIs, Gemini, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, Java, TypeScript, JavaScript, SQL, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, Kubernetes, Spring Boot, ReactJS, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "AI Engineer (~3 yrs) building trustworthy agent and retrieval systems that ground answers in enterprise knowledge, backed by event-driven FastAPI services, quality measurement and failure tracing.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "Agent Skills & Agentic Workflows",
+      "RAG",
+      "LangGraph",
+      "LangChain",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "C++",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "Kubernetes",
+      "Spring Boot",
+      "ReactJS",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Functions",
+      "Azure Databricks",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "Jr Agentic AI Engineer",
+  "company": "Proclink",
+  "location": "Hyderabad",
+  "url": "https://www.naukri.com/job-listings-jr-agentic-ai-engineer-proclink-hyderabad-3-to-5-years-181226029209",
+  "source": "Naukri",
+  "posted": "2026-12-19",
+  "score": 76,
+  "matched": [
+   "autonomous and multi-agent systems",
+   "integrating LLMs + agentic workflows + RAG",
+   "Python",
+   "agent-to-agent collaboration + enterprise tool integration"
+  ],
+  "gaps": [
+   "specific stack: GitHub Copilot Agent SDK + Microsoft Agent Framework (Pradeep uses LangGraph)",
+   "staffing/consulting employer, hike moderate",
+   "pay not shown, estimate only ~18-26 LPA"
+  ],
+  "summary": "Agentic AI role building autonomous multi-agent systems with LLMs, RAG and agent-to-agent collaboration — aligned with Pradeep's LangGraph agent work, though the JD names Microsoft Agent Framework specifically.",
+  "id": "proclink-jr-agentic-ai-engineer",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) building autonomous, multi-agent systems that integrate LLMs, RAG and enterprise tools, with agent-to-agent orchestration via LangGraph and agentic workflows.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Agent Skills \\& Agentic Workflows, LangGraph, LangChain, RAG, OpenAI/Anthropic APIs, Gemini, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, C++, Java, TypeScript, JavaScript, SQL, Dart\n\\item \\textbf{Frameworks:} FastAPI, Kubernetes, ReactJS, Spring Boot, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "AI Engineer (~3 yrs) building autonomous, multi-agent systems that integrate LLMs, RAG and enterprise tools, with agent-to-agent orchestration via LangGraph and agentic workflows.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "Agent Skills & Agentic Workflows",
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "C++",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "Kubernetes",
+      "ReactJS",
+      "Spring Boot",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Functions",
+      "Azure Databricks",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "AIML Engineer (Healthcare)",
+  "company": "Health Data Max",
+  "location": "Hyderabad (Hybrid)",
+  "url": "https://www.naukri.com/job-listings-aiml-engineer-healthcare-health-data-max-hyderabad-0-to-3-years-171226019185",
+  "source": "Naukri",
+  "posted": "2026-12-17",
+  "score": 72,
+  "matched": [
+   "AI/ML + GenAI applied to healthcare data",
+   "LLM solutions for clinical data processing + info extraction",
+   "data processing pipelines, structured + unstructured",
+   "Python"
+  ],
+  "gaps": [
+   "0-3 yrs band (slightly junior)",
+   "healthcare domain new to Pradeep",
+   "pay not shown, estimate only ~15-24 LPA"
+  ],
+  "summary": "AI/ML + GenAI engineering on healthcare data, with LLM-based clinical document extraction and pipelines — a good fit for Pradeep's RAG and data-pipeline work in a new domain.",
+  "id": "health-data-max-aiml-engineer-healthcare",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI/ML Engineer (\\~{}3 yrs) applying LLMs and RAG to extract insight from unstructured documents, building Python data pipelines for structured and unstructured sources.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} RAG, LangChain, LangGraph, Agent Skills \\& Agentic Workflows, OpenAI/Anthropic APIs, Gemini, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, SQL, Java, TypeScript, JavaScript, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, Spring Boot, ReactJS, Kubernetes, Flutter\n\\item \\textbf{Tools:} Azure Databricks, Azure Functions, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "AI/ML Engineer (~3 yrs) applying LLMs and RAG to extract insight from unstructured documents, building Python data pipelines for structured and unstructured sources.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "Agent Skills & Agentic Workflows",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "SQL",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "C++",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "Spring Boot",
+      "ReactJS",
+      "Kubernetes",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Databricks",
+      "Azure Functions",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "AI Engineer",
+  "company": "Meldx Technologies",
+  "location": "Bengaluru",
+  "url": "https://www.naukri.com/job-listings-ai-engineer-meldx-technologies-bengaluru-3-to-5-years-161226023585",
+  "source": "Naukri",
+  "posted": "2026-12-17",
+  "score": 70,
+  "matched": [
+   "build/deploy LLMs with Python and SQL",
+   "integrate generative AI into existing systems",
+   "TypeScript + React for prompt-engineering apps"
+  ],
+  "gaps": [
+   "Django-heavy backend (Pradeep uses FastAPI)",
+   "web-scraping/data-gen emphasis",
+   "pay not shown, estimate only ~15-24 LPA"
+  ],
+  "summary": "LLM engineering with Python/SQL plus TypeScript/React prompt-engineering UI; good Python+LLM overlap though the stack leans Django and front-end.",
+  "id": "meldx-technologies-ai-engineer",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nAI Engineer (\\~{}3 yrs) building and deploying LLM-backed applications in Python with TypeScript/React front-ends for prompt-engineering tooling, integrating generative AI into existing systems.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Prompt Engineering, RAG, LangChain, LangGraph, OpenAI/Anthropic APIs, Gemini, Agent Skills \\& Agentic Workflows, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, TypeScript, JavaScript, SQL, Java, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, ReactJS, Spring Boot, Kubernetes, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "AI Engineer (~3 yrs) building and deploying LLM-backed applications in Python with TypeScript/React front-ends for prompt-engineering tooling, integrating generative AI into existing systems.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "Prompt Engineering",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "Agent Skills & Agentic Workflows",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Java",
+      "C++",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "ReactJS",
+      "Spring Boot",
+      "Kubernetes",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Functions",
+      "Azure Databricks",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "Associate AI Engineer",
+  "company": "Kensium Solutions",
+  "location": "Hyderabad",
+  "url": "https://www.naukri.com/job-listings-associate-ai-engineer-opsmaven-hyderabad-1-to-3-years-151226037755",
+  "source": "Naukri",
+  "posted": "2026-12-16",
+  "score": 70,
+  "matched": [
+   "own modules end to end: data model, APIs, screens, release",
+   "build AI agents + LLM features + third-party API integrations",
+   "set up AI workflows: rules files, context, reusable prompts"
+  ],
+  "gaps": [
+   "client-facing demo/requirements work",
+   "full-stack web ownership over pure AI",
+   "1-3 yrs band, pay not shown, estimate only ~14-22 LPA"
+  ],
+  "summary": "End-to-end module ownership with AI agents, LLM features and integrations plus client demos — fits Pradeep's fullstack AI background, though lighter on deep agentic depth.",
+  "id": "kensium-solutions-associate-ai-engineer",
+  "found": "2026-12-20",
+  "latex": "\\documentclass[10pt]{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage[margin=0.6in]{geometry}\n\\usepackage[hidelinks]{hyperref}\n\\usepackage{enumitem,titlesec}\n\\pagestyle{empty}\n\\titleformat{\\section}{\\large\\scshape}{}{0em}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{6pt}{3pt}\n\\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}\n\\begin{document}\n\\noindent{\\LARGE\\bfseries Pradeep Konda}\\\\ \\textit{AI Engineer}\\\\ {\\small PHONE | EMAIL | LINKEDIN | GITHUB (fill in before sending)}\n\\section*{Summary}\nFullstack AI Engineer (\\~{}3 yrs) owning modules end to end --- data model, FastAPI services, UI and release --- while building LLM features, AI agents and third-party integrations.\n\\section*{Skills Summary}\n\\begin{itemize}\n\\item \\textbf{LLM/AI:} Agent Skills \\& Agentic Workflows, LangChain, LangGraph, RAG, OpenAI/Anthropic APIs, Gemini, Prompt Engineering, JSON Schema, Pydantic\n\\item \\textbf{Languages:} Python, TypeScript, JavaScript, SQL, Java, C++, Dart\n\\item \\textbf{Frameworks:} FastAPI, ReactJS, Spring Boot, Kubernetes, Flutter\n\\item \\textbf{Tools:} Azure Functions, Azure Databricks, Helm, Git, Postman, OracleDB\n\\item \\textbf{DevOps/Testing:} CI/CD (Azure DevOps), Docker, Pytest, Test Case Generation, JUnit\n\\end{itemize}\n\\section*{Experience}\n\\noindent\\textbf{Technumen}\\hfill \\\\\n\\textit{AI Engineer}\\hfill Jul 2026 -- Present\n\\begin{itemize}\n\\item \\textbf{Google Internal Tools:} Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.\n\\item \\textbf{Agent Skills:} Developed several AI agent skills that update test cases and test them as they run.\n\\item \\textbf{Test Case Agents:} Built agents that write and test test cases for Google Workspace.\n\\end{itemize}\n\\noindent\\textbf{Shimento}\\hfill Hyderabad, India\\\\\n\\textit{Fullstack AI Engineer}\\hfill Nov 2025 -- Jun 2026\n\\begin{itemize}\n\\item \\textbf{Agentic AI Systems:} Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.\n\\item \\textbf{VS Code Extension:} Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.\n\\item \\textbf{Backend AI Services:} Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.\n\\item \\textbf{LLM Integrations:} Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.\n\\item \\textbf{System Design:} Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability.\n\\end{itemize}\n\\noindent\\textbf{UBS}\\hfill Pune, India\\\\\n\\textit{Software Engineer}\\hfill Aug 2023 -- Nov 2025\n\\begin{itemize}\n\\item \\textbf{LLM-Powered Code Analyzer:} Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.\n\\item \\textbf{Multi-Agent Workflows:} Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.\n\\item \\textbf{Context + Code Understanding:} Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.\n\\item \\textbf{RAG Pipelines:} Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.\n\\item \\textbf{Backend Integrations:} Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.\n\\item \\textbf{Optimization:} Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30\\%.\n\\item \\textbf{Deployment CI/CD:} Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps.\n\\end{itemize}\n\\section*{Projects}\n\\noindent\\textbf{Ariadne: On-Call Agent with Graph Memory}\\hfill Oct 2026\\\\\n\\textit{Graph Hacks (FalkorDB) | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Agent Design:} Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.\n\\item \\textbf{Measured Memory:} Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests.\n\\end{itemize}\n\\noindent\\textbf{AgriN: Digital Agriculture Advisory Network}\\hfill 2026\\\\\n\\textit{Personal Project}\n\\begin{itemize}\n\\item \\textbf{Deterministic Engine:} FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.\n\\item \\textbf{Pipeline and ML:} Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app.\n\\end{itemize}\n\\noindent\\textbf{Jal Panchayat: Village Water Safety Verdicts}\\hfill 2026\\\\\n\\textit{Code for a Billion | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Fail-Closed Engine:} Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.\n\\item \\textbf{Safe Narration:} Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31\\%.\n\\end{itemize}\n\\noindent\\textbf{RoadLedger: Road Defect Measurement}\\hfill 2026\\\\\n\\textit{OpenCV AI Competition 2026 | Personal Project}\n\\begin{itemize}\n\\item \\textbf{Measured Evidence:} OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.\n\\item \\textbf{Live Capture:} Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders.\n\\end{itemize}\n\\section*{Education}\n\\noindent\\textbf{Army Institute of Technology}\\hfill Pune, India\\\\\n\\textit{B.E. in Computer Science and Engineering; CGPA: 8.87 / 10}\\hfill Aug 2019 -- Jun 2023\n\\section*{Certifications}\n\\begin{itemize}\n\\item \\textbf{PL-300:} Power BI Data Analyst Associate\n\\item \\textbf{AI-900:} Azure AI Fundamentals\n\\item \\textbf{AZ-900:} Azure Fundamentals\n\\item \\textbf{DP-900:} Azure Data Fundamentals\n\\end{itemize}\n\\end{document}",
+  "resume": {
+   "summary": "Fullstack AI Engineer (~3 yrs) owning modules end to end — data model, FastAPI services, UI and release — while building LLM features, AI agents and third-party integrations.",
+   "skills": [
+    {
+     "label": "LLM/AI",
+     "items": [
+      "Agent Skills & Agentic Workflows",
+      "LangChain",
+      "LangGraph",
+      "RAG",
+      "OpenAI/Anthropic APIs",
+      "Gemini",
+      "Prompt Engineering",
+      "JSON Schema",
+      "Pydantic"
+     ]
+    },
+    {
+     "label": "Languages",
+     "items": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Java",
+      "C++",
+      "Dart"
+     ]
+    },
+    {
+     "label": "Frameworks",
+     "items": [
+      "FastAPI",
+      "ReactJS",
+      "Spring Boot",
+      "Kubernetes",
+      "Flutter"
+     ]
+    },
+    {
+     "label": "Tools",
+     "items": [
+      "Azure Functions",
+      "Azure Databricks",
+      "Helm",
+      "Git",
+      "Postman",
+      "OracleDB"
+     ]
+    },
+    {
+     "label": "DevOps/Testing",
+     "items": [
+      "CI/CD (Azure DevOps)",
+      "Docker",
+      "Pytest",
+      "Test Case Generation",
+      "JUnit"
+     ]
+    }
+   ],
+   "experience": [
+    {
+     "company": "Technumen",
+     "location": "",
+     "role": "AI Engineer",
+     "dates": "Jul 2026 – Present",
+     "bullets": [
+      "Google Internal Tools: Worked on several agentic AI projects with Google as the client, using Google's internal tools including Gemini and Jetski.",
+      "Agent Skills: Developed several AI agent skills that update test cases and test them as they run.",
+      "Test Case Agents: Built agents that write and test test cases for Google Workspace."
+     ]
+    },
+    {
+     "company": "Shimento",
+     "location": "Hyderabad, India",
+     "role": "Fullstack AI Engineer",
+     "dates": "Nov 2025 – Jun 2026",
+     "bullets": [
+      "Agentic AI Systems: Designed and implemented agent-based workflows using LangChain and LangGraph for complex reasoning, validation, and tool orchestration.",
+      "VS Code Extension: Developed a VS Code extension using TypeScript to provide AI-assisted code understanding, context-aware actions, and seamless backend integration.",
+      "Backend AI Services: Built scalable Python backend services using FastAPI to handle LangChain-based computation, agent execution, and structured LLM outputs.",
+      "LLM Integrations: Integrated OpenAI/AzureOpenAI models with deterministic JSON schema validation using Pydantic to ensure reliable and reproducible AI responses.",
+      "System Design: Designed end-to-end fullstack architecture connecting editor extensions, AI agents, and backend services with robust error handling and observability."
+     ]
+    },
+    {
+     "company": "UBS",
+     "location": "Pune, India",
+     "role": "Software Engineer",
+     "dates": "Aug 2023 – Nov 2025",
+     "bullets": [
+      "LLM-Powered Code Analyzer: Developed a Python application using GPT-4 API to analyze and summarize large code repositories. Built deterministic JSON I/O contracts using Pydantic, and exposed via FastAPI service.",
+      "Multi-Agent Workflows: Experimented with LangChain-based pipelines to orchestrate tool calling and validation for developer-facing automation tasks.",
+      "Context + Code Understanding: Integrated AST parsing and static analysis into LLM workflows to improve accuracy of code recommendations.",
+      "RAG Pipelines: Prototyped retrieval-augmented generation (RAG) with embeddings for knowledge grounding in internal tools.",
+      "Backend Integrations: Designed REST APIs for financial systems using Spring Boot and FastAPI; ensured robust error handling and logging.",
+      "Optimization: Improved service performance via caching, query optimization, and asynchronous processing; reduced latency by 30%.",
+      "Deployment CI/CD: Containerized services with Docker, deployed on Azure Kubernetes Service (AKS) using Helm, and integrated automated pipelines with Azure DevOps."
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Ariadne: On-Call Agent with Graph Memory",
+     "sub": "Graph Hacks (FalkorDB) · Personal Project",
+     "dates": "Oct 2026",
+     "bullets": [
+      "Agent Design: Built an on-call agent over a FalkorDB graph with nine graph tools; Cypher and graph algorithms rank the suspect commit while the LLM only chooses tools and explains, so the verdict is unchanged without the model.",
+      "Measured Memory: Resolved incidents are written back as reusable plans; across 20 alerts per arm the warm path took four tool calls and reached the same culprit as cold on all 20. Shipped an MCP server, Alertmanager webhook, hosted demo and 168 tests."
+     ]
+    },
+    {
+     "name": "AgriN: Digital Agriculture Advisory Network",
+     "sub": "Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Deterministic Engine: FAO-56 evapotranspiration, soil and paddy water balance, nutrients and crop rotation are computed by code; the LLM only narrates, and a guard rejects any figure that is not in the engine output.",
+      "Pipeline and ML: Ingests weather, soil and Sentinel satellite data on a schedule; shipped an on-device rice disease model (10 classes, 0.981 accuracy on answered photos) with cloud fallback, spend caps and an offline-first mobile app."
+     ]
+    },
+    {
+     "name": "Jal Panchayat: Village Water Safety Verdicts",
+     "sub": "Code for a Billion · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Fail-Closed Engine: Deterministic IS 10500 verdict engine over 16 water-quality parameters that reports untested water as unknown, never safe; 19 property tests.",
+      "Safe Narration: Narration guard blocks invented figures and the boiling myth; reply rendering runs with no model. Public data shows 72,606 contaminated samples with remedial action recorded for 31%."
+     ]
+    },
+    {
+     "name": "RoadLedger: Road Defect Measurement",
+     "sub": "OpenCV AI Competition 2026 · Personal Project",
+     "dates": "2026",
+     "bullets": [
+      "Measured Evidence: OpenCV pipeline that rectifies the road plane and measures each defect's area in square metres, scores agreement across views and asks a person when they disagree; 41 invariant tests.",
+      "Live Capture: Phone-mounted capture mode and a review UI deployed on AWS CloudFront, producing prioritised, costed repair work orders."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "VuNet Systems",
+  "location": "Bengaluru",
+  "url": "https://www.naukri.com/job-listings-machine-learning-engineer-vunet-systems-bengaluru-1-to-6-years-161226502490",
+  "source": "Naukri",
+  "posted": "2026-12-17",
+  "score": 66,
+  "matched": [
+   "Series B deep-tech product (strong hike potential)",
+   "Big Data + ML observability platform, Python",
+   "large-scale (28B txns/month) production ML"
+  ],
+  "gaps": [
+   "more classical ML / big-data than LLM / agentic (Pradeep's core)",
+   "pay not shown, estimate only ~18-30 LPA funded-startup band"
+  ],
+  "summary": "Funded deep-tech product building ML observability at scale; good hike potential and Python match, but weighted toward classical ML/big-data over Pradeep's LLM/agentic focus (score 60-69, no tailored resume).",
+  "id": "vunet-systems-machine-learning-engineer",
+  "found": "2026-12-20"
+ },
+ {
+  "title": "AI Engineer / Junior AI Engineer (Start-Up)",
+  "company": "LRR Technologies",
+  "location": "Hyderabad (Banjara Hills)",
+  "url": "https://www.naukri.com/job-listings-ai-engineer-junior-ai-engineer-for-start-up-lrr-technologies-hyderabad-0-to-3-years-141226028653",
+  "source": "Naukri",
+  "posted": "2026-12-15",
+  "score": 65,
+  "matched": [
+   "AI agents + execution harnesses with RAG + LangGraph",
+   "MERN stack + Python",
+   "agentic workflows under real-world constraints"
+  ],
+  "gaps": [
+   "0-2 yrs target (Pradeep ~3, over band)",
+   "early-career start-up pay, likely below 22 LPA current",
+   "MERN/full-stack heavy"
+  ],
+  "summary": "Early-career start-up role on AI agents with RAG and LangGraph plus MERN — relevant agentic work, but pitched at 0-2 yrs so likely below Pradeep's current pay (score 60-69, no tailored resume).",
+  "id": "lrr-technologies-ai-engineer-junior-ai-e",
+  "found": "2026-12-20"
  }
 ]
